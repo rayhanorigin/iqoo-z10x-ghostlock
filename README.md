@@ -1,3 +1,6 @@
+<h1 align="center">IQOO Z10X GHOSTLOCK ROOT</h1>
+<p align="center"><a href="README_BN.md">Bengali</a></p>
+
 # 🧠 Warning #
 **This is only for educational purpose. I Don't encourage anybody to Root and I'm not responsible for your device bricking or any damage.** 
 
