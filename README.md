@@ -18,3 +18,5 @@
 - _**You can't reboot normally on this root or else the root will disappear. You have to Soft-restart for the root to last.**_
 ### 4. When the exploit succeeds and takes you to KernelSU, immediately Flash this [Module](Link) and **soft-restart** from KernelSU power menu.
 ### 5. 🎉 Congrats! Now you have ROOTed your IQOO Z10x! But be careful about what modules or modifications you're achieving. Some modifications may brick or bootloop the device.
+
+## ℹ️ Tested on IQOO Z10x Chinese with 15.0.22.0.W10 & Indian with 16.1.18.0.W30.
