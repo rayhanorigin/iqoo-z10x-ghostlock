@@ -10,7 +10,7 @@
 ---
 ## 🎩 Installation
 ### 1. Download and Install Ghostlock, KernelSU.
-- [**Chinese**]() | [**Indian**](https://github.com/rayhanorigin/iqoo-z10x-ghostlock/releases/tag/Indian)
+- [**Chinese**](https://github.com/rayhanorigin/iqoo-z10x-ghostlock/releases/tag/Chinese) | [**Indian**](https://github.com/rayhanorigin/iqoo-z10x-ghostlock/releases/tag/Indian)
 - *(Note: You'll need different versions of Ghostlock for Chinese and Indian)*
 ### 2. Parse the boot.img (Skip this step for Indian variant)
 ### 3. Click Run to start the Exploit
