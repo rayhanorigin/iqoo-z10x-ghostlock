@@ -20,3 +20,12 @@
 ### 5. 🎉 Congrats! Now you have ROOTed your IQOO Z10x! But be careful about what modules or modifications you're achieving. Some modifications may brick or bootloop the device.
 
 ## ℹ️ Tested on IQOO Z10x Chinese with 15.0.22.0.W10 & Indian with 16.1.18.0.W30.
+## 📱 Screenshots
+# **Indian**
+<img width="480" alt="IMG_20261202_122432_566" src="https://github.com/user-attachments/assets/4060e3cb-9cf1-4a36-b371-c04d2366163c" />
+
+# **Chinese**
+<img width="480" alt="chinese" src="https://github.com/user-attachments/assets/7faeef53-c6c0-4e5c-ac8c-2763314b20f4" />
+
+
+
