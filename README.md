@@ -1,14 +1,19 @@
-# iqoo-z10x-ghostlock
-Tutorial &amp; Required tools to Achieve Temporary Root on IQOO Z10x.
----
-## Requirements
+# 🧠 Warning #
+**This is only for educational purpose. I Don't encourage anybody to Root and I'm not responsible for your device bricking or any damage.** 
+
+## 👂 Requirements
 ### 1. IQOO Z10x
 ### 2. Firmware Version : 
 - 15.0.22.0.W10 or Lower (Chinese)
 - 16.1.18.0.W30 or Lower (Indian) (***Note**: 19.0.W30 has fixed the vulnerability*)
 ### 3. Boot.img of the Firmware you're using. Here: [Chinese](https://vivoota.vercel.app/#china-iQOO-Z10x) [Indian - No Need](null)
 ---
-## Installation
+## 🎩 Installation
 ### 1. Download and Install Ghostlock, KernelSU.
+- [**Chinese**]() | [**Indian**]()
 - *(Note: You'll need different versions of Ghostlock for Chinese and Indian)*
 ### 2. Parse the boot.img (Skip this step for Indian variant)
+### 3. Click Run to start the Exploit
+- (*Note: On a fail run, the device will face a kernel panic and reboot. Don't panic it wont hurt the device and you have to try again and again until the exploit succeed and shifts you to KernelSU screen*)
+### 4. When the exploit succeeds and takes you to KernelSU, immediately Flash this [Module](Link) and **soft-restart** from KernelSU power menu.
+### 5. 🎉 Congrats! Now you have ROOTed your IQOO Z10x! But be careful about what modules or modifications you're achieving. Some modifications may brick or bootloop the device.
