@@ -15,5 +15,6 @@
 ### 2. Parse the boot.img (Skip this step for Indian variant)
 ### 3. Click Run to start the Exploit
 - (*Note: On a fail run, the device will face a kernel panic and reboot. Don't panic it wont hurt the device and you have to try again and again until the exploit succeed and shifts you to KernelSU screen*)
+- _**You can't reboot normally on this root or else the root will disappear. You have to Soft-restart for the root to last.**_
 ### 4. When the exploit succeeds and takes you to KernelSU, immediately Flash this [Module](Link) and **soft-restart** from KernelSU power menu.
 ### 5. 🎉 Congrats! Now you have ROOTed your IQOO Z10x! But be careful about what modules or modifications you're achieving. Some modifications may brick or bootloop the device.
